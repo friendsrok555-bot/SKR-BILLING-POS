@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B2545" />
+      <stop offset="100%" stop-color="#0056B3" />
+    </linearGradient>
+    <linearGradient id="badge" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#0070E0" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)" />
+  <!-- Crisp storefront awning + receipt motif -->
+  <path d="M116 178 C116 154 134 136 158 136 H354 C378 136 396 154 396 178 V204 C396 225 379 242 358 242 C344 242 332 234 326 222 C320 234 308 242 294 242 C280 242 268 234 262 222 C256 234 244 242 230 242 C216 242 204 234 198 222 C192 234 180 242 166 242 C145 242 116 225 116 204 Z" fill="url(#badge)" />
+  <rect x="136" y="252" width="240" height="128" rx="22" fill="#FFFFFF" />
+  <rect x="166" y="282" width="108" height="16" rx="8" fill="#0B2545" />
+  <rect x="166" y="312" width="76" height="14" rx="7" fill="#94A3B8" />
+  <rect x="166" y="338" width="92" height="14" rx="7" fill="#CBD5E1" />
+  <!-- Rupee mark -->
+  <circle cx="328" cy="316" r="36" fill="#E11D48" />
+  <text x="328" y="332" font-family="sans-serif" font-size="44" font-weight="800" fill="#FFFFFF" text-anchor="middle">&#8377;</text>
+</svg>

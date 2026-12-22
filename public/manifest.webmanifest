@@ -1,0 +1,33 @@
+{
+  "id": "/",
+  "name": "KiranaSetu POS — Retail & Wholesale Billing",
+  "short_name": "KiranaSetu",
+  "description": "AI-powered Indian Kirana & Retail POS billing, batch inventory, Udhar khata, purchase OCR, and profit analytics.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "theme_color": "#0B2545",
+  "background_color": "#0B2545",
+  "categories": ["business", "finance", "productivity"],
+  "icons": [
+    {
+      "src": "/pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

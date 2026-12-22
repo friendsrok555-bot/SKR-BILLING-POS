@@ -1,0 +1,6 @@
+{
+  "name": "KiranaSetu POS — Retail & Wholesale Billing",
+  "description": "AI-powered Indian Kirana & Retail POS billing, batch inventory, Udhar khata, purchase OCR, and profit analytics.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
